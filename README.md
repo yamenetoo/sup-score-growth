@@ -233,3 +233,11 @@ If you use this code, please cite:
 ## License
 
 [MIT](LICENSE) © 2026 Mohamad Yamen AL Mohamad
+
+## Related neural network inference
+
+- [seqgrow](https://github.com/yamenetoo/seqgrow) — Sequential hypothesis testing with online FDR control.
+- [fst-architecture-selection](https://github.com/yamenetoo/fst-architecture-selection) — Fixed-sequence testing with family-wise error control.
+- [Artificial-Neural-Network-Analysis-Using-Statistical-Approaches](https://github.com/yamenetoo/Artificial-Neural-Network-Analysis-Using-Statistical-Approaches) — Statistical analysis and compression of trained networks.
+
+If this software helps your research or teaching, consider starring the relevant repository and citing the applicable work.
