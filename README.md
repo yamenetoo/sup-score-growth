@@ -24,6 +24,19 @@ Code by **Mohamad Yamen AL Mohamad** (Department of Statistics, University of Ta
 
 ---
 
+## Explore recorded research results
+
+| Study | Recorded output |
+|---|---|
+| Test size and power | [size_power.csv](results/size_power.csv) |
+| Local power | [local_power.pdf](results/local_power.pdf) |
+| Network growth | [growth.csv](results/growth.csv) |
+| Deep networks | [deep.csv](results/deep.csv) |
+| CNN experiments | [cnn.csv](results/cnn.csv) |
+| Sensitivity | [sensitivity.csv](results/sensitivity.csv) |
+
+These are recorded experimental results, not universal guarantees. Consult the method assumptions and experiment settings before interpreting the error rates. See [citation metadata](CITATION.cff) for attribution.
+
 ## Contents
 
 - [The idea in one picture](#the-idea-in-one-picture)
